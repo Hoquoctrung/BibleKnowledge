@@ -6,7 +6,7 @@ export const week14 = {
     {
       question: "Sau khi dân sự đúc con bò vàng, Môi-se đã làm gì với tượng ấy?",
       answers: [
-        "Colocar el ídolo dentro del tabernáculo para guardarlo",
+        "Đem tượng bò vàng đặt lại trong hội mạc để cất giữ",
         "Đốt tượng, nghiền thành bụi rồi rải trên mặt nước",
         "Đem tượng chôn kín dưới chân núi Si-na-i",
         "Trao tượng cho A-rôn đem cất giữ trong trại"
