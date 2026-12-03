@@ -12,7 +12,7 @@ export const week14 = {
         "Gửi cho A-rôn giữ"
       ],
       correct: 1,
-      reference: "Xuất Ê-díp-tô Ký 32:19-20",
+      difficulty: "Dễ",      reference: "Xuất Ê-díp-tô Ký 32:19-20",
       explanation: "Môi-se đốt tượng bò con, nghiền thành bụi, rải trên mặt nước rồi cho dân Y-sơ-ra-ên uống."
     },
     {
@@ -24,7 +24,7 @@ export const week14 = {
         "Đồng lấy từ bàn thờ xông hương"
       ],
       correct: 0,
-      reference: "Xuất Ê-díp-tô Ký 38:8",
+      difficulty: "Trung bình",      reference: "Xuất Ê-díp-tô Ký 38:8",
       explanation: "Thùng và chân thùng bằng đồng được làm từ các gương đồng của những người đàn bà phục dịch nơi cửa hội mạc."
     },
     {
@@ -36,7 +36,7 @@ export const week14 = {
         "Bên bờ Biển Đỏ"
       ],
       correct: 1,
-      reference: "Xuất Ê-díp-tô Ký 33:7",
+      difficulty: "Dễ",      reference: "Xuất Ê-díp-tô Ký 33:7",
       explanation: "Môi-se dựng hội mạc ngoài trại quân, cách xa trại; người nào tìm cầu Đức Giê-hô-va thì đi ra đó."
     },
     {
@@ -48,7 +48,7 @@ export const week14 = {
         "Không đoái đến sự gian ác của loài người"
       ],
       correct: 1,
-      reference: "Xuất Ê-díp-tô Ký 34:5-7",
+      difficulty: "Trung bình",      reference: "Xuất Ê-díp-tô Ký 34:5-7",
       explanation: "Đức Giê-hô-va công bố danh Ngài là Đức Chúa Trời nhân từ, thương xót, chậm nóng giận, dư dật ân điển và chân thật."
     },
     {
@@ -60,7 +60,7 @@ export const week14 = {
         "Các tấm bảng bằng vàng"
       ],
       correct: 0,
-      reference: "Xuất Ê-díp-tô Ký 39:22-26",
+      difficulty: "Trung bình",      reference: "Xuất Ê-díp-tô Ký 39:22-26",
       explanation: "Gấu áo choàng được làm các quả lựu bằng chỉ xanh, tím, đỏ điều và vải gai xe mịn, xen kẽ với những quả chuông bằng vàng."
     },
     {
@@ -72,7 +72,7 @@ export const week14 = {
         "Đá cẩm thạch bọc vàng"
       ],
       correct: 0,
-      reference: "Xuất Ê-díp-tô Ký 37:1-2",
+      difficulty: "Khó",      reference: "Xuất Ê-díp-tô Ký 37:1-2",
       explanation: "Bết-sa-lê-ên đóng hòm bằng gỗ si-tim và bọc vàng ròng cả trong lẫn ngoài."
     },
     {
@@ -84,7 +84,7 @@ export const week14 = {
         "Nadab và A-bi-hu"
       ],
       correct: 1,
-      reference: "Xuất Ê-díp-tô Ký 35:30-35",
+      difficulty: "Trung bình",      reference: "Xuất Ê-díp-tô Ký 35:30-35",
       explanation: "Bết-sa-lê-ên được Đức Chúa Trời gọi đích danh; Ô-hô-li-áp cùng làm việc với ông và được ban sự khôn ngoan để dạy người khác."
     },
     {
@@ -96,7 +96,7 @@ export const week14 = {
         "Quyền miễn trừ mọi đau khổ"
       ],
       correct: 0,
-      reference: "Rô-ma 9:4-5",
+      difficulty: "Dễ",      reference: "Rô-ma 9:4-5",
       explanation: "Phao-lô kể ra nhiều đặc ân Đức Chúa Trời ban cho dân Y-sơ-ra-ên, trong đó có sự làm con nuôi, vinh hiển, giao ước, luật pháp và lời hứa."
     },
     {
@@ -108,7 +108,7 @@ export const week14 = {
         "Người đã từ chối phục vụ Phao-lô"
       ],
       correct: 1,
-      reference: "Phi-líp 2:25-30",
+      difficulty: "Khó",      reference: "Phi-líp 2:25-30",
       explanation: "Phao-lô gọi Ep-ba-phô-đích là anh em, bạn cùng làm việc, bạn cùng chiến trận, sứ giả và người phục vụ nhu cầu của mình; ông đã liều mạng vì công việc Đấng Christ."
     },
     {
@@ -120,7 +120,7 @@ export const week14 = {
         "Quyền tể trị của Ngài"
       ],
       correct: 1,
-      reference: "Rô-ma 9:14-16",
+      difficulty: "Khó",      reference: "Rô-ma 9:14-16",
       explanation: "Phao-lô nhấn mạnh rằng điều đó chẳng phải bởi kẻ muốn hay người chạy, bèn là bởi Đức Chúa Trời thương xót."
     },
     {
@@ -132,7 +132,7 @@ export const week14 = {
         "Chỉ quan tâm đến công việc riêng"
       ],
       correct: 2,
-      reference: "Phi-líp 2:3-4",
+      difficulty: "Dễ",      reference: "Phi-líp 2:3-4",
       explanation: "Phao-lô khuyên chớ làm điều chi vì lòng tranh cạnh hoặc hư vinh, nhưng phải khiêm nhường và chăm về lợi ích của người khác."
     },
     {
@@ -144,7 +144,7 @@ export const week14 = {
         "Không chịu trải qua sự đau khổ"
       ],
       correct: 0,
-      reference: "Phi-líp 2:6-8",
+      difficulty: "Khó",      reference: "Phi-líp 2:6-8",
       explanation: "Đấng Christ vốn có hình Đức Chúa Trời nhưng đã tự bỏ mình đi, lấy hình tôi tớ và vâng phục cho đến chết, thậm chí chết trên thập tự giá."
     },
     {
@@ -156,7 +156,7 @@ export const week14 = {
         "Giấu danh Ngài khỏi muôn dân"
       ],
       correct: 1,
-      reference: "Phi-líp 2:9-11",
+      difficulty: "Khó",      reference: "Phi-líp 2:9-11",
       explanation: "Đức Chúa Trời đã đem Ngài lên rất cao và ban cho Ngài danh trên hết mọi danh, để mọi đầu gối đều quỳ xuống và mọi lưỡi đều xưng Jesus Christ là Chúa."
     },
     {
@@ -168,7 +168,7 @@ export const week14 = {
         "Quan xét của dân Y-sơ-ra-ên"
       ],
       correct: 0,
-      reference: "Hê-bơ-rơ 7:1-2",
+      difficulty: "Dễ",      reference: "Hê-bơ-rơ 7:1-2",
       explanation: "Mên-chi-xê-đéc vừa là vua Sa-lem, vừa là thầy tế lễ của Đức Chúa Trời Chí Cao; Áp-ra-ham đã dâng một phần mười cho người."
     },
     {
@@ -180,7 +180,7 @@ export const week14 = {
         "Để mỗi người tự tìm cách mà không có sự giúp đỡ"
       ],
       correct: 0,
-      reference: "I Cô-rinh-tô 10:12-13",
+      difficulty: "Trung bình",      reference: "I Cô-rinh-tô 10:12-13",
       explanation: "Phao-lô cảnh báo người tưởng mình đứng hãy giữ kẻo ngã; Đức Chúa Trời thành tín, không để sự cám dỗ quá sức và sẽ mở đường ra."
     }
   ]
