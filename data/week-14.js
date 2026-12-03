@@ -16,16 +16,16 @@ export const week14 = {
       explanation: "Môi-se đốt tượng bò con, nghiền thành bụi, rải trên mặt nước rồi cho dân Y-sơ-ra-ên uống."
     },
     {
-      question: "Khi Môi-se xuống núi và thấy dân sự thờ lạy con bò vàng, ông đã làm gì với hai bảng chứng?",
+      question: "Theo Xuất Ê-díp-tô Ký 38:8, cái thùng và chân thùng bằng đồng được làm từ vật liệu nào?",
       answers: [
-        "Đặt hai bảng chứng trước mặt A-rôn",
-        "Ném xuống đất và đập vỡ dưới chân núi",
-        "Trao cho Giô-suê cất giữ",
-        "Đem trở lại trên núi"
+        "Các gương đồng của những người đàn bà phục dịch nơi cửa hội mạc",
+        "Những chiếc vòng vàng của dân sự",
+        "Các tấm bạc dâng hiến",
+        "Đồng lấy từ bàn thờ xông hương"
       ],
-      correct: 1,
-      reference: "Xuất Ê-díp-tô Ký 32:15-19",
-      explanation: "Thấy bò con và sự nhảy múa, Môi-se nổi giận và ném hai bảng chứng khỏi tay, làm vỡ dưới chân núi."
+      correct: 0,
+      reference: "Xuất Ê-díp-tô Ký 38:8",
+      explanation: "Thùng và chân thùng bằng đồng được làm từ các gương đồng của những người đàn bà phục dịch nơi cửa hội mạc."
     },
     {
       question: "Theo Xuất Ê-díp-tô Ký 33, Môi-se dựng hội mạc ở đâu sau khi dân sự phạm tội?",
@@ -52,16 +52,16 @@ export const week14 = {
       explanation: "Đức Giê-hô-va công bố danh Ngài là Đức Chúa Trời nhân từ, thương xót, chậm nóng giận, dư dật ân điển và chân thật."
     },
     {
-      question: "Sau khi từ núi Si-na-i xuống, điều gì đặc biệt xảy ra với mặt Môi-se?",
+      question: "Theo Xuất Ê-díp-tô Ký 39:22-26, áo choàng xanh của ê-phót có chi tiết gì ở chung quanh gấu áo?",
       answers: [
-        "Mặt ông trở nên trắng như tuyết",
-        "Da mặt ông sáng chói vì đã nói chuyện với Đức Giê-hô-va",
-        "Mặt ông bị thương",
-        "Mặt ông không còn nhìn thấy được"
+        "Những quả chuông vàng xen kẽ với trái lựu",
+        "Mười hai viên ngọc quý",
+        "Những tua bằng chỉ đỏ",
+        "Các tấm bảng bằng vàng"
       ],
-      correct: 1,
-      reference: "Xuất Ê-díp-tô Ký 34:29-35",
-      explanation: "Da mặt Môi-se sáng chói vì ông đã nói chuyện với Đức Giê-hô-va; ông phải lấy khăn che mặt khi nói với dân sự."
+      correct: 0,
+      reference: "Xuất Ê-díp-tô Ký 39:22-26",
+      explanation: "Gấu áo choàng được làm các quả lựu bằng chỉ xanh, tím, đỏ điều và vải gai xe mịn, xen kẽ với những quả chuông bằng vàng."
     },
     {
       question: "Trong việc đóng hòm bảng chứng, vật liệu nào được dùng làm hòm?",
@@ -100,16 +100,16 @@ export const week14 = {
       explanation: "Phao-lô kể ra nhiều đặc ân Đức Chúa Trời ban cho dân Y-sơ-ra-ên, trong đó có sự làm con nuôi, vinh hiển, giao ước, luật pháp và lời hứa."
     },
     {
-      question: "Phao-lô dùng hai con trai của Áp-ra-ham để minh họa điều gì trong Rô-ma 9?",
+      question: "Theo Phi-líp 2:25-30, Ep-ba-phô-đích là người như thế nào đối với Phao-lô và Hội Thánh?",
       answers: [
-        "Mọi người đều nhận cùng một lời hứa",
-        "Con cái theo xác thịt không tự động là con cái của lời hứa",
-        "Ích-ma-ên là người kế tự lời hứa",
-        "Y-sác được chọn vì lớn tuổi hơn"
+        "Một người xa lạ chỉ tình cờ đến thăm",
+        "Anh em, bạn cùng làm việc, bạn cùng chiến trận và sứ giả của Hội Thánh",
+        "Người cai trị thành Phi-líp",
+        "Người đã từ chối phục vụ Phao-lô"
       ],
       correct: 1,
-      reference: "Rô-ma 9:6-9",
-      explanation: "Phao-lô giải thích rằng không phải mọi người sinh ra từ Y-sơ-ra-ên đều thật là Y-sơ-ra-ên; lời hứa được thực hiện qua Y-sác."
+      reference: "Phi-líp 2:25-30",
+      explanation: "Phao-lô gọi Ep-ba-phô-đích là anh em, bạn cùng làm việc, bạn cùng chiến trận, sứ giả và người phục vụ nhu cầu của mình; ông đã liều mạng vì công việc Đấng Christ."
     },
     {
       question: "Theo Rô-ma 9:16, sự lựa chọn của Đức Chúa Trời không tùy thuộc vào điều gì?",
