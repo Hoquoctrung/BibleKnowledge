@@ -6,10 +6,10 @@ export const week14 = {
     {
       question: "Sau khi dân sự đúc con bò vàng, Môi-se đã làm gì với tượng ấy?",
       answers: [
-        "Đem tượng vào trong hội mạc",
-        "Đốt, nghiền thành bụi rồi rải xuống nước",
-        "Chôn tượng ở chân núi Si-na-i",
-        "Trao tượng lại cho A-rôn cất giữ"
+        "Colocar el ídolo dentro del tabernáculo para guardarlo",
+        "Đốt tượng, nghiền thành bụi rồi rải trên mặt nước",
+        "Đem tượng chôn kín dưới chân núi Si-na-i",
+        "Trao tượng cho A-rôn đem cất giữ trong trại"
       ],
       correct: 1,
       difficulty: "Dễ",
@@ -19,10 +19,10 @@ export const week14 = {
     {
       question: "Theo Xuất Ê-díp-tô Ký 38:8, cái thùng và chân thùng bằng đồng được làm từ vật liệu nào?",
       answers: [
-        "Gương đồng của các phụ nữ phục dịch nơi cửa hội mạc",
-        "Vòng vàng do dân sự đem dâng",
-        "Bạc lấy từ các lễ vật của dân",
-        "Đồng lấy từ những vật dụng trong hội mạc"
+        "Gương đồng của các phụ nữ phục dịch ngay cửa hội mạc",
+        "Những chiếc vòng vàng do các gia đình trong dân dâng lên",
+        "Các tấm bạc được quyên góp để dựng nơi thánh",
+        "Đồng lấy từ những vật dụng dùng trong bàn thờ xông hương"
       ],
       correct: 0,
       difficulty: "Trung bình",
@@ -32,10 +32,10 @@ export const week14 = {
     {
       question: "Theo Xuất Ê-díp-tô Ký 33, Môi-se dựng hội mạc ở đâu sau khi dân sự phạm tội?",
       answers: [
-        "Ngay giữa khu trại của dân sự",
-        "Bên ngoài trại, cách xa khu dân cư",
-        "Trên sườn núi Si-na-i",
-        "Gần bờ biển nơi dân từng vượt qua"
+        "Ở ngay trung tâm khu trại của dân Y-sơ-ra-ên",
+        "Ở ngoài trại quân, cách xa nơi dân cư đóng trại",
+        "Trên đỉnh núi Si-na-i, nơi Môi-se gặp Đức Chúa Trời",
+        "Bên bờ Biển Đỏ, nơi dân sự từng vượt qua trên đất khô"
       ],
       correct: 1,
       difficulty: "Dễ",
@@ -45,10 +45,10 @@ export const week14 = {
     {
       question: "Khi Đức Giê-hô-va phán danh Ngài trước mặt Môi-se, Ngài tự bày tỏ là Đấng như thế nào?",
       answers: [
-        "Thánh khiết, nghiêm khắc và không dung thứ",
-        "Nhân từ, thương xót, chậm giận và đầy ân điển",
-        "Công bình, mạnh mẽ và không hề thay đổi",
-        "Khôn ngoan, quyền năng và vượt trên muôn vật"
+        "Hay giận, nghiêm khắc và không tha thứ cho người phạm lỗi",
+        "Nhân từ, thương xót, chậm nóng giận và đầy ân điển",
+        "Công bình, quyền năng và không hề thay đổi ý định",
+        "Khôn ngoan, thánh khiết và vượt trên mọi tạo vật"
       ],
       correct: 1,
       difficulty: "Trung bình",
@@ -58,10 +58,10 @@ export const week14 = {
     {
       question: "Theo Xuất Ê-díp-tô Ký 39:22-26, áo choàng xanh của ê-phót có chi tiết gì ở chung quanh gấu áo?",
       answers: [
-        "Chuông vàng được xen kẽ với những trái lựu",
-        "Mười hai viên ngọc được đính quanh gấu áo",
-        "Những tua chỉ đỏ được kết thành từng chùm",
-        "Các bảng vàng nhỏ được gắn đều quanh áo"
+        "Những quả chuông vàng được xen kẽ với các trái lựu",
+        "Mười hai viên ngọc quý được đính quanh gấu áo",
+        "Những tua chỉ đỏ được kết thành nhiều chùm nhỏ",
+        "Các bảng vàng nhỏ được gắn đều quanh phần gấu áo"
       ],
       correct: 0,
       difficulty: "Trung bình",
@@ -71,10 +71,10 @@ export const week14 = {
     {
       question: "Trong việc đóng hòm bảng chứng, vật liệu nào được dùng làm hòm?",
       answers: [
-        "Gỗ si-tim, bọc vàng ròng cả trong lẫn ngoài",
-        "Gỗ bá hương, phủ bạc ở mặt bên ngoài",
-        "Đồng nguyên khối, dát vàng ở bốn góc",
-        "Đá quý ghép lại, viền bằng vàng ròng"
+        "Gỗ si-tim, bọc vàng ròng cả phía trong lẫn phía ngoài",
+        "Gỗ bá hương, phủ bạc nguyên chất ở mặt bên ngoài",
+        "Đồng nguyên khối, dát vàng ròng tại cả bốn góc",
+        "Đá quý ghép lại, viền vàng và lót bạc ở bên trong"
       ],
       correct: 0,
       difficulty: "Khó",
@@ -84,10 +84,10 @@ export const week14 = {
     {
       question: "Ai là hai người được Đức Chúa Trời ban sự khôn ngoan và tài khéo để hướng dẫn công việc chế tạo đền tạm?",
       answers: [
-        "Môi-se và A-rôn",
-        "Bết-sa-lê-ên và Ô-hô-li-áp",
-        "Giô-suê và Ca-lép",
-        "Na-đáp và A-bi-hu"
+        "Môi-se cùng A-rôn, hai người lãnh đạo dân Y-sơ-ra-ên",
+        "Bết-sa-lê-ên cùng Ô-hô-li-áp, những người thợ được chọn",
+        "Giô-suê cùng Ca-lép, hai người trung tín trong dân",
+        "Na-đáp cùng A-bi-hu, hai con trai của thầy tế lễ A-rôn"
       ],
       correct: 1,
       difficulty: "Trung bình",
@@ -97,10 +97,10 @@ export const week14 = {
     {
       question: "Theo Rô-ma 9:4-5, những đặc ân nào thuộc về dân Y-sơ-ra-ên?",
       answers: [
-        "Sự làm con nuôi, vinh hiển, giao ước và luật pháp",
-        "Quyền cai trị, đất đai, chiến thắng và của cải",
-        "Sự khôn ngoan, sức mạnh, tuổi thọ và danh tiếng",
-        "Đền thờ, ngai vua, quân đội và quyền xét xử"
+        "Sự làm con nuôi, vinh hiển, giao ước, luật pháp và lời hứa",
+        "Quyền cai trị, đất đai, chiến thắng và của cải dư dật",
+        "Sự khôn ngoan, sức mạnh, tuổi thọ và danh tiếng lớn",
+        "Đền thờ, ngai vua, quân đội và quyền xét xử muôn dân"
       ],
       correct: 0,
       difficulty: "Dễ",
@@ -110,10 +110,10 @@ export const week14 = {
     {
       question: "Theo Phi-líp 2:25-30, Ep-ba-phô-đích là người như thế nào đối với Phao-lô và Hội Thánh?",
       answers: [
-        "Người khách lạ đến thăm trong thời gian ngắn",
-        "Anh em, bạn đồng công và sứ giả của Hội Thánh",
-        "Người cai trị thành Phi-líp và các vùng lân cận",
-        "Người phục vụ riêng, nhưng đã bỏ công việc giữa chừng"
+        "Một người khách lạ chỉ ghé thăm trong thời gian ngắn",
+        "Anh em, bạn đồng công, bạn chiến trận và sứ giả Hội Thánh",
+        "Người cai trị thành Phi-líp cùng các vùng lân cận",
+        "Người phục vụ riêng cho Phao-lô nhưng đã bỏ dở công việc"
       ],
       correct: 1,
       difficulty: "Khó",
@@ -123,10 +123,10 @@ export const week14 = {
     {
       question: "Theo Rô-ma 9:16, sự lựa chọn của Đức Chúa Trời không tùy thuộc vào điều gì?",
       answers: [
-        "Lòng thương xót và lời hứa của Đức Chúa Trời",
-        "Ý muốn và việc làm của con người",
-        "Quyền tể trị và sự công bình của Đức Chúa Trời",
-        "Đức tin và sự thành tín của người được gọi"
+        "Lòng thương xót cùng những lời hứa của Đức Chúa Trời",
+        "Ý muốn và việc làm của con người, dù họ rất sốt sắng",
+        "Quyền tể trị cùng sự công bình của Đức Chúa Trời",
+        "Đức tin và sự thành tín của người được Đức Chúa Trời gọi"
       ],
       correct: 1,
       difficulty: "Khó",
@@ -136,10 +136,10 @@ export const week14 = {
     {
       question: "Theo Phi-líp 2:3-4, tín đồ cần có thái độ nào đối với người khác?",
       answers: [
-        "Chỉ tìm lợi ích và danh dự cho bản thân",
-        "Xem người khác kém giá trị hơn mình",
-        "Khiêm nhường và quan tâm đến lợi ích người khác",
-        "Chỉ lo việc riêng, không can dự chuyện người"
+        "Chỉ tìm kiếm lợi ích và danh dự cho chính bản thân mình",
+        "Xem người khác là thấp kém và không đáng được tôn trọng",
+        "Sống khiêm nhường, coi trọng người khác và chăm lợi ích họ",
+        "Chỉ quan tâm đến việc riêng, không để ý nhu cầu người khác"
       ],
       correct: 2,
       difficulty: "Dễ",
@@ -150,9 +150,9 @@ export const week14 = {
       question: "Theo Phi-líp 2:6-8, Chúa Jesus đã hạ mình đến mức nào?",
       answers: [
         "Trở nên tôi tớ, mang thân phận loài người và chịu chết",
-        "Trở thành thiên sứ để phục vụ trên trời",
-        "Sống giữa người quyền quý và tránh mọi đau khổ",
-        "Giữ địa vị cao trọng, không chịu nhục hình"
+        "Trở thành thiên sứ để phục vụ Đức Chúa Trời trên trời",
+        "Sống giữa người quyền quý, tránh mọi đau khổ trần gian",
+        "Giữ địa vị cao trọng, không chịu sỉ nhục hay chết đau đớn"
       ],
       correct: 0,
       difficulty: "Khó",
@@ -162,10 +162,10 @@ export const week14 = {
     {
       question: "Theo Phi-líp 2:9-11, Đức Chúa Trời đã làm gì sau khi Chúa Jesus hạ mình vâng phục?",
       answers: [
-        "Đưa Ngài trở lại địa vị một người bình thường",
-        "Tôn Ngài lên cao và ban danh trên hết mọi danh",
-        "Trao quyền cai trị Hội Thánh cho các môn đồ",
-        "Giấu danh Ngài để muôn dân không nhận biết"
+        "Đưa Ngài trở lại địa vị của một người bình thường giữa dân",
+        "Tôn Ngài lên rất cao, ban cho Ngài danh trên hết mọi danh",
+        "Trao quyền cai trị Hội Thánh và muôn dân cho các môn đồ",
+        "Giấu danh Ngài đi để muôn dân không thể nhận biết Ngài"
       ],
       correct: 1,
       difficulty: "Khó",
@@ -175,10 +175,10 @@ export const week14 = {
     {
       question: "Theo Hê-bơ-rơ 7:1-2, Mên-chi-xê-đéc là vua của Sa-lem và cũng là ai?",
       answers: [
-        "Thầy tế lễ của Đức Chúa Trời Chí Cao",
-        "Vua cai trị xứ Ai Cập",
-        "Thầy tế lễ phục vụ thần Ba-anh",
-        "Quan xét đứng đầu các chi phái Y-sơ-ra-ên"
+        "Thầy tế lễ của Đức Chúa Trời Chí Cao, Đấng dựng nên trời đất",
+        "Vua cai trị xứ Ai Cập và các vùng đất lân cận",
+        "Thầy tế lễ phục vụ thần Ba-anh trong xứ Ca-na-an",
+        "Quan xét đứng đầu các chi phái và cai trị dân Y-sơ-ra-ên"
       ],
       correct: 0,
       difficulty: "Dễ",
@@ -188,10 +188,10 @@ export const week14 = {
     {
       question: "Theo I Cô-rinh-tô 10:12-13, khi gặp sự cám dỗ, Đức Chúa Trời sẽ làm gì?",
       answers: [
-        "Giữ gìn người tin khỏi mọi cám dỗ trong đời",
-        "Không để cám dỗ quá sức và mở đường cho chịu đựng",
-        "Cất hết trách nhiệm để người tin không vấp ngã",
-        "Để mỗi người tự chống chọi mà không giúp đỡ"
+        "Giữ người tin Chúa khỏi phải đối diện bất cứ cám dỗ nào",
+        "Không để cám dỗ quá sức và mở đường cho họ chịu đựng",
+        "Cất hết trách nhiệm để người tin không còn có thể vấp ngã",
+        "Để mỗi người tự chống chọi, không cần sự giúp đỡ nào"
       ],
       correct: 1,
       difficulty: "Trung bình",
