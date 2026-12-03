@@ -59,7 +59,7 @@ export const week14 = {
       question: "Theo Xuất Ê-díp-tô Ký 39:22-26, áo choàng xanh của ê-phót có chi tiết gì ở chung quanh gấu áo?",
       answers: [
         "Những quả chuông vàng được xen kẽ với các trái lựu",
-        "Mười hai viên ngọc quý được đính quanh gấu áo",
+        "Mười hai viên ngọc quý được đính quanh gấu áo như trên bảng đeo ngực",
         "Những tua chỉ đỏ được kết thành nhiều chùm nhỏ",
         "Các bảng vàng nhỏ được gắn đều quanh phần gấu áo"
       ],
@@ -72,7 +72,7 @@ export const week14 = {
       question: "Trong việc đóng hòm bảng chứng, vật liệu nào được dùng làm hòm?",
       answers: [
         "Gỗ si-tim, bọc vàng ròng cả phía trong lẫn phía ngoài",
-        "Gỗ bá hương, phủ bạc nguyên chất ở mặt bên ngoài",
+        "Gỗ bá hương, phủ bạc nguyên chất ở mặt bên ngoài và gia cố bằng đồng",
         "Đồng nguyên khối, dát vàng ròng tại cả bốn góc",
         "Đá quý ghép lại, viền vàng và lót bạc ở bên trong"
       ],
@@ -84,7 +84,7 @@ export const week14 = {
     {
       question: "Ai là hai người được Đức Chúa Trời ban sự khôn ngoan và tài khéo để hướng dẫn công việc chế tạo đền tạm?",
       answers: [
-        "Môi-se cùng A-rôn, hai người lãnh đạo dân Y-sơ-ra-ên",
+        "Môi-se cùng A-rôn, hai người lãnh đạo dân Y-sơ-ra-ên trong cuộc hành trình",
         "Bết-sa-lê-ên cùng Ô-hô-li-áp, những người thợ được chọn",
         "Giô-suê cùng Ca-lép, hai người trung tín trong dân",
         "Na-đáp cùng A-bi-hu, hai con trai của thầy tế lễ A-rôn"
@@ -98,7 +98,7 @@ export const week14 = {
       question: "Theo Rô-ma 9:4-5, những đặc ân nào thuộc về dân Y-sơ-ra-ên?",
       answers: [
         "Sự làm con nuôi, vinh hiển, giao ước, luật pháp và lời hứa",
-        "Quyền cai trị, đất đai, chiến thắng và của cải dư dật",
+        "Quyền cai trị, đất đai, chiến thắng và của cải dư dật qua nhiều thế hệ",
         "Sự khôn ngoan, sức mạnh, tuổi thọ và danh tiếng lớn",
         "Đền thờ, ngai vua, quân đội và quyền xét xử muôn dân"
       ],
@@ -112,7 +112,7 @@ export const week14 = {
       answers: [
         "Một người khách lạ chỉ ghé thăm trong thời gian ngắn",
         "Anh em, bạn đồng công, bạn chiến trận và sứ giả Hội Thánh",
-        "Người cai trị thành Phi-líp cùng các vùng lân cận",
+        "Người cai trị thành Phi-líp cùng các vùng lân cận, đại diện chính quyền La Mã",
         "Người phục vụ riêng cho Phao-lô nhưng đã bỏ dở công việc"
       ],
       correct: 1,
@@ -176,7 +176,7 @@ export const week14 = {
       question: "Theo Hê-bơ-rơ 7:1-2, Mên-chi-xê-đéc là vua của Sa-lem và cũng là ai?",
       answers: [
         "Thầy tế lễ của Đức Chúa Trời Chí Cao, Đấng dựng nên trời đất",
-        "Vua cai trị xứ Ai Cập và các vùng đất lân cận",
+        "Vua cai trị xứ Ai Cập và các vùng đất lân cận, nắm quyền trên nhiều dân tộc",
         "Thầy tế lễ phục vụ thần Ba-anh trong xứ Ca-na-an",
         "Quan xét đứng đầu các chi phái và cai trị dân Y-sơ-ra-ên"
       ],
